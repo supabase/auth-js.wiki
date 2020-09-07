@@ -11,10 +11,10 @@
 
 #### User functions
 
-* [`user()`](https://github.com/supabase/gotrue-js/wiki/api-user)
-* [`user().update()`](https://github.com/supabase/gotrue-js/wiki/api-user-update)
-* [`user().logout()`](https://github.com/supabase/gotrue-js/wiki/api-user-logout)
+* [`user()`](https://github.com/supabase/gotrue-js/wiki/user())
+* [`user().update()`](https://github.com/supabase/gotrue-js/wiki/user().update())
+* [`user().logout()`](https://github.com/supabase/gotrue-js/wiki/user().logout())
 
 #### Hooks/callback
 
-* [`onAuthStateChange()`](https://github.com/supabase/gotrue-js/wiki/api-hook-onauthstatechange)
+* [`onAuthStateChange()`](https://github.com/supabase/gotrue-js/wiki/onAuthStateChange())
