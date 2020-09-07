@@ -4,7 +4,7 @@
 
 #### General functions
 
-* [signup()](https://github.com/supabase/gotrue-js/wiki/api-signup)
+* [signup()](https://github.com/supabase/gotrue-js/wiki/signup())
 * [login()](https://github.com/supabase/gotrue-js/wiki/api-login)
 * [forgotPassword()](https://github.com/supabase/gotrue-js/wiki/api-forgot-password)
 * [forgotPassword()](https://github.com/supabase/gotrue-js/wiki/api-jwt)
