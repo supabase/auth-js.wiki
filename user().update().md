@@ -1,0 +1,1 @@
+`user().update()` lets you update a user's account. This API will return a promise that gets resolved once the user account has been updated.
